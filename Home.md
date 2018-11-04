@@ -16,3 +16,6 @@ Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/a
 Accept-Encoding: gzip, deflate, br
 Accept-Language: en-US,zh-CN;q=0.8,zh;q=0.6,en;q=0.4
 Cookie: 
+
+说明：
+   简单的HTTP示例，了解HTTP协议的实现方法。功能不够完善，实际中应该根据不同的url和不同的请求方法进行不同的处理，并返回不同的响应报文，另外这里的请求报文长度限制在bufferSize范围内，太长则接收不全。不能返回图片等流类型的数据，流类型只需要响应报文中写清楚Content-Type的类型，并将相应数据写入到报文的主体就好了。
